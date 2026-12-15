@@ -4,9 +4,9 @@
 https://greencart-l9zt-gamma.vercel.app/
 
 # GreenCart – Online Grocery Application
-<br>
-Tech Stack: HTML, CSS, JavaScript, ReactJS, Node.js, MongoDB
-<br>
+
+#### Tech Stack: HTML, CSS, JavaScript, ReactJS, Node.js, MongoDB
+
 A comprehensive full-stack grocery e-commerce platform with responsive design, user authentication, shopping cart, order management, and admin panel. Features role-based authentication and performance optimization for seamless user experience.
 <br>
 <h3>Key Features:</h3>
