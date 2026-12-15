@@ -10,11 +10,13 @@ Tech Stack: HTML, CSS, JavaScript, ReactJS, Node.js, MongoDB
 A comprehensive full-stack grocery e-commerce platform with responsive design, user authentication, shopping cart, order management, and admin panel. Features role-based authentication and performance optimization for seamless user experience.
 <br>
 <h3>Key Features:</h3>
-• Responsive full-stack design
-• Login & authentication system
-• Product catalog & cart management
-• Checkout & order tracking
-• Admin panel with dashboard
-• Role-based access control
-• MongoDB database integration
-• Performance optimized
+<ul>
+  <li>Responsive full-stack design</li>
+  <li>Login & authentication system</li>
+  <li>Product catalog & cart management</li>
+  <li>Checkout & order tracking</li>
+  <li>Admin panel with dashboard</li>
+  <li>Role-based access control</li>
+  <li>MongoDB database integration</li>
+  <li>Performance optimized</li>
+</ul>
